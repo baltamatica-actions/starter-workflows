@@ -1,0 +1,6 @@
+{
+  "name": "Baltamatica Tests",
+  "description": "Set up Baltamatica, run tests, and upload reports.",
+  "iconName": "check-circle",
+  "categories": ["Testing", "Continuous integration"]
+}

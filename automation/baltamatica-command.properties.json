@@ -1,0 +1,6 @@
+{
+  "name": "Baltamatica Command",
+  "description": "Set up Baltamatica and run an inline command.",
+  "iconName": "terminal",
+  "categories": ["Automation", "Testing", "Continuous integration"]
+}

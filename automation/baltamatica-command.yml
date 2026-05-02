@@ -1,0 +1,20 @@
+name: Baltamatica Command
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  command:
+    runs-on: ubuntu-latest
+    env:
+      BALTAMATICA_LICENSE_TOKEN: ${{ secrets.BALTAMATICA_LICENSE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: baltamatica-actions/setup-baltamatica@v1
+        with:
+          version: latest
+          cache: true
+      - uses: baltamatica-actions/run-command@v1
+        with:
+          command: "disp('hello from Baltamatica')"

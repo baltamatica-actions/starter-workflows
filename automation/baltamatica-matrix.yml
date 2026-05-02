@@ -1,0 +1,25 @@
+name: Baltamatica Matrix CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      BALTAMATICA_LICENSE_TOKEN: ${{ secrets.BALTAMATICA_LICENSE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: baltamatica-actions/setup-baltamatica@v1
+        with:
+          version: "1.2.0"
+          cache: true
+      - uses: baltamatica-actions/run-tests@v1
+        with:
+          test-results-junit: test-results/results.xml
+          code-coverage-cobertura: coverage/coverage.xml

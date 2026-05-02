@@ -1,0 +1,6 @@
+{
+  "name": "Baltamatica Matrix CI",
+  "description": "Run Baltamatica tests on Linux, Windows, and macOS.",
+  "iconName": "workflow",
+  "categories": ["Testing", "Continuous integration"]
+}

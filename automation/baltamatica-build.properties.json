@@ -1,0 +1,6 @@
+{
+  "name": "Baltamatica Build",
+  "description": "Set up Baltamatica and run build tasks.",
+  "iconName": "package",
+  "categories": ["Build", "Continuous integration"]
+}
